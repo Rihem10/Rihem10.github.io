@@ -57,7 +57,7 @@ nav a:hover{color:var(--ink);background:var(--alt)}
       <a href="#contact" data-en="Contact">Contact</a>
     </nav>
     <div class="hdr-btns">
-      <a class="btn" id="cvLink" href="cv.pdf" data-en="Résumé">CV</a>
+      <a class="btn" id="cvLink" href="CV.pdf" data-en="Résumé">CV</a>
       <a class="btn acc" href="#contact" data-en="Let’s talk">Échangeons</a>
     </div>
     <div class="lang" role="group" aria-label="Langue / Language">
@@ -96,7 +96,7 @@ nav a:hover{color:var(--ink);background:var(--alt)}
     <div id="apropos">
       <span class="badge" data-en="Available for an end-of-studies internship">Disponible pour un stage de fin d’études</span>
       <h1><span data-en="Hello, I’m">Bonjour, je suis</span><br><span class="nm">Rihem</span></h1>
-      <p class="sub" data-en="Industrial engineering · Functional SAP (MM/SD) · ERP &amp; EDI">Génie industriel · SAP fonctionnel (MM/SD) · ERP &amp; EDI</p>
+      <p class="sub" data-en="Industrial engineering · Functional SAP (MM/SD/PM) · ERP, EDI &amp; maintenance">Génie industriel · SAP fonctionnel (MM/SD/PM) · ERP, EDI &amp; maintenance</p>
       <p class="txt" data-en="I connect business processes and information systems: purchasing, sales, logistics and the data flows between companies. My projects simulate real ERP integration scenarios, tested and documented the way a functional consultant would.">Je relie les processus métier et les systèmes d’information : achats, ventes, logistique et flux de données entre entreprises. Mes projets simulent des intégrations ERP réelles, testées et documentées comme le ferait un consultant fonctionnel.</p>
       <div class="cta">
         <a class="btn acc" href="#contact" data-en="Contact me">Me contacter</a>
@@ -111,8 +111,8 @@ nav a:hover{color:var(--ink);background:var(--alt)}
     <div class="side">
       <div class="photo">
         <span class="ini">RB</span>
-        <img src="photo.jpg" alt="Photo de Rihem Ben Othmen" onerror="this.remove();document.getElementById('phNote').hidden=false">
-        <small id="phNote" hidden data-en="Add your photo: photo.jpg">Ajoute ta photo : photo.jpg</small>
+        <img src="photo.png" alt="Photo de Rihem Ben Othmen" onerror="this.remove();document.getElementById('phNote').hidden=false">
+        <small id="phNote" hidden data-en="Add your photo: photo.png">Ajoute ta photo : photo.png</small>
       </div>
       <div class="stats">
         <div><b>14 / 14</b><span data-en="automated tests">tests automatisés</span></div>
@@ -209,6 +209,20 @@ nav a:hover{color:var(--ink);background:var(--alt)}
       </article>
 
       <article class="pc" data-c="erp qual">
+        <div class="img"><img src="cockpit.png" width="1400" height="875" alt="Cockpit de pilotage de la maintenance : indicateurs, préventif en retard, pannes par équipement, coûts" loading="lazy"></div>
+        <div class="body">
+          <span class="cat" data-en="SAP PM / EAM · Maintenance KPIs">SAP PM / EAM · KPI maintenance</span>
+          <h3 data-en="Maintenance performance cockpit">Cockpit de pilotage de la maintenance</h3>
+          <p data-en="Case study (fictitious company, simulated data): maintenance process, 9 KPIs with explicit rules (preventive compliance, MTTR, MTBF, costs), SAP PM mapping, cockpit with a guided demo and 12 test scenarios.">Cas d’étude (entreprise fictive, données simulées) : processus de maintenance, 9 KPI aux règles explicites (préventif à temps, MTTR, MTBF, coûts), rapprochement SAP PM, cockpit avec démo guidée et 12 scénarios de recette.</p>
+          <ul class="tags"><li>SAP PM / EAM</li><li>MTBF · MTTR</li><li data-en="Functional design">Conception fonctionnelle</li><li>Python</li></ul>
+          <div class="links">
+            <a class="btn acc" href="https://rihem10.github.io/sap-pm-maintenance-portfolio/dashboard/cockpit.html#guide" data-en="Guided demo">Démo guidée</a>
+            <a class="btn" href="https://github.com/Rihem10/sap-pm-maintenance-portfolio" data-en="Code &amp; docs">Code et docs</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pc" data-c="erp qual">
         <div class="img">
           <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="var(--card)"/><path d="M48 26h24M53 26v26L36 84a8 8 0 0 0 7 12h34a8 8 0 0 0 7-12L67 52V26" fill="none" stroke="var(--acc)" stroke-width="5" stroke-linejoin="round"/><path d="M42 76h36l6 10a5 5 0 0 1-4 7H40a5 5 0 0 1-4-7z" fill="var(--acc)" opacity=".35"/></svg>
         </div>
@@ -260,7 +274,7 @@ nav a:hover{color:var(--ink);background:var(--alt)}
       <div>
         <h3 data-en="ERP &amp; SAP processes">Processus ERP &amp; SAP</h3>
         <p data-en="Understanding how purchasing and sales flows work in an ERP.">Comprendre comment circulent les flux achats et ventes dans un ERP.</p>
-        <ul><li>Procure-to-Pay</li><li>Order-to-Cash</li><li>SAP MM / SD <small data-en="(concepts)">(notions)</small></li><li>IDocs ORDERS / ORDRSP</li><li>Odoo <small data-en="(coursework)">(cours)</small></li></ul>
+        <ul><li>Procure-to-Pay</li><li>Order-to-Cash</li><li>SAP MM / SD <small data-en="(concepts)">(notions)</small></li><li>SAP PM / EAM <small data-en="(concepts)">(notions)</small></li><li data-en="Maintenance KPIs (MTBF, MTTR)">KPI maintenance (MTBF, MTTR)</li><li>IDocs ORDERS / ORDRSP</li><li>Odoo <small data-en="(coursework)">(cours)</small></li></ul>
       </div>
       <div>
         <h3 data-en="Functional analysis">Analyse fonctionnelle</h3>
@@ -301,7 +315,7 @@ nav a:hover{color:var(--ink);background:var(--alt)}
     </div>
     <div class="cv-box">
       <p data-en="Full résumé in PDF">Le CV complet en PDF</p>
-      <a class="btn acc" id="cvLink2" href="cv.pdf" data-en="Download my résumé">Télécharger mon CV</a>
+      <a class="btn acc" id="cvLink2" href="CV.pdf" data-en="Download my résumé">Télécharger mon CV</a>
     </div>
   </div>
 </section>
