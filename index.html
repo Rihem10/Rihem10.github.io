@@ -55,6 +55,12 @@ nav a:hover{color:var(--ink);background:var(--alt)}
       <a href="#projets" data-en="Projects">Projets</a>
       <a href="#competences" data-en="Skills">Compétences</a>
       <a href="#contact" data-en="Contact">Contact</a>
+      <a href="mailto:benothmenrihem10@gmail.com">E-mail</a>
+      <a href="https://www.linkedin.com/in/rihem-ben-othmen"
+        target="_blank"
+        rel="noopener noreferrer">
+       LinkedIn
+      </a>     
     </nav>
     <div class="hdr-btns">
       <a class="btn" id="cvLink" href="CV.pdf" data-en="Résumé">CV</a>
@@ -373,11 +379,11 @@ footer nav{display:flex}
 
 <script>
 {
-  /* ====== YOUR DETAILS: fill these three lines, everything updates ====== */
   const PROFILE = {
-    email: '',          // e.g. 'benothmenrihem10@gmail.com'
-    linkedin: '',       // e.g. 'www.linkedin.com/in/rihem-ben-othmen'
-  };
+  // conserve ici les autres propriétés existantes
+  email: 'benothmenrihem10@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/rihem-ben-othmen'
+};
   /* ===================================================================== */
 
   const $ = id => document.getElementById(id);
