@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import Ant from "./Ant";
 import { nav, ui, hero, type Lang } from "./content";
 
 export default function Header({ lang }: { lang: Lang }) {
@@ -30,7 +29,6 @@ export default function Header({ lang }: { lang: Lang }) {
     <header ref={bar} className="bar" onKeyDown={(e) => e.key === "Escape" && setOpen(false)}>
       <div className="wrap bar-in">
         <a className="brand" href="#top">
-          <svg viewBox="-16 -12 32 24" aria-hidden="true"><Ant /></svg>
           <span><b>Rihem Ben Othmen</b><small>{ui.role[lang]}</small></span>
         </a>
         <button className="btn small burger" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>{ui.menu[lang]}</button>

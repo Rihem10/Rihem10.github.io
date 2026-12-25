@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Rihem Ben Othmen, industrial engineering and supply chain",
   description:
     "Portfolio of Rihem Ben Othmen, industrial engineering student at ENIB: supply chain, ERP and data.",
-  icons: { icon: "/fourmi.svg" },
+  icons: { icon: "/nuee.svg" },
   alternates: { canonical: "/en/", languages: { fr: "/", en: "/en/" } },
 };
 

@@ -3,7 +3,8 @@
 Next.js, React et TypeScript, exporté en pages statiques pour GitHub Pages.
 
 - `components/content.ts` : tous les textes, en français et en anglais.
-- `components/colony.ts` : la simulation de la colonie de fourmis.
+- `components/swarm.ts` : la nuée (WebGL2) et ses formes.
+- `components/Sky.tsx` : relie la nuée au défilement de la page.
 - `components/Portfolio.tsx` : les sections de la page.
 - `app/globals.css` : couleurs, typographie et animations.
 - `public/` : CV, certificats et images.

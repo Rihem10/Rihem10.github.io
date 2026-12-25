@@ -11,13 +11,13 @@ export const contact = {
 };
 
 export const nav: { id: string; label: T }[] = [
+  { id: "a-propos", label: t("À propos", "About") },
   { id: "principe", label: t("Principe", "Principle") },
+  { id: "competences", label: t("Compétences", "Skills") },
   { id: "methode", label: t("Méthode", "Method") },
   { id: "experiences", label: t("Expériences", "Experience") },
   { id: "projets", label: t("Projets", "Projects") },
-  { id: "competences", label: t("Compétences", "Skills") },
-  { id: "parcours", label: t("Parcours", "Education") },
-  { id: "a-propos", label: t("À propos", "About") },
+  { id: "formation", label: t("Formation", "Education") },
   { id: "engagement", label: t("Engagement", "Clubs") },
   { id: "contact", label: t("Contact", "Contact") },
 ];
@@ -27,8 +27,8 @@ export const ui = {
   menu: t("Menu", "Menu"),
   openAll: t("Tout déplier", "Expand all"),
   closeAll: t("Tout replier", "Collapse all"),
-  pause: t("Mettre les fourmis en pause", "Pause the ants"),
-  play: t("Relancer les fourmis", "Restart the ants"),
+  pause: t("Mettre l’animation en pause", "Pause the animation"),
+  play: t("Relancer l’animation", "Restart the animation"),
   online: t("En ligne", "Online"),
   openCase: t("Ouvrir le dossier", "Open the case"),
   closeCase: t("Fermer le dossier", "Close the case"),
@@ -37,10 +37,10 @@ export const ui = {
 };
 
 export const hero = {
-  title: [t("Chercher le bon chemin.", "Find the right path."), t("Le rendre durable.", "Make it last.")],
+  title: [t("Relier l’information.", "Connect the information."), t("Faire avancer les flux.", "Keep things flowing.")],
   text: t(
-    "Élève ingénieure en génie industriel à l’ENIB. Je relie supply chain, ERP et données pour fiabiliser les flux.",
-    "Industrial engineering student at ENIB. I connect supply chain, ERP and data to make flows reliable.",
+    "Élève ingénieure en génie industriel à l’ENIB, je relie ERP, supply chain et données pour que chaque maillon avance au bon moment.",
+    "Industrial engineering student at ENIB, I connect ERP, supply chain and data so that every link moves at the right time.",
   ),
   work: t("Voir les réalisations", "See my work"),
   method: t("Ma méthode", "My method"),
@@ -54,26 +54,26 @@ export const hero = {
 };
 
 export const principle = {
-  title: t("Une trace vaut mieux qu’un plan", "A trail beats a plan"),
+  title: t("Bien coordonner vaut mieux que tout contrôler", "Good coordination beats total control"),
   text: t(
-    "Une fourmi ne connaît pas la carte. La colonie essaie, garde la trace de ce qui marche et abandonne le reste. C’est ma façon d’aborder un flux : mesurer, tester, renforcer.",
-    "An ant has no map. The colony tries, keeps the trail of what works and drops the rest. That is how I approach a flow: measure, test, reinforce.",
+    "Dans une nuée d’étourneaux, personne ne commande. Chaque oiseau s’accorde avec ses voisins, et le groupe entier change de direction. C’est ma façon d’aborder un flux : relier, partager l’information, ajuster.",
+    "In a murmuration of starlings, nobody gives orders. Each bird adjusts to its neighbours, and the whole group changes direction. That is how I approach a flow: connect, share information, adjust.",
   ),
-  need: t("Besoin", "Need"),
-  delivery: t("Livraison", "Delivery"),
-  share: t("des fourmis suivent le chemin court", "of the ants follow the short path"),
-  block: t("Bloquer le chemin court", "Block the short path"),
-  unblock: t("Rouvrir le chemin court", "Reopen the short path"),
-  canvas: t(
-    "Simulation : des fourmis relient Besoin et Livraison par trois chemins. Plus un chemin est court, plus sa trace se renforce.",
-    "Simulation: ants link Need and Delivery along three paths. The shorter the path, the stronger its trail becomes.",
-  ),
-  how: t("Comment la colonie choisit", "How the colony chooses"),
+  meter: t("de coordination entre voisins", "coordination between neighbours"),
+  cut: t("Couper l’information", "Cut the information"),
+  restore: t("Rétablir l’information", "Restore the information"),
+  how: t("Le lien avec un ERP", "The link with an ERP"),
   steps: [
-    { h: t("Mesurer", "Measure"), p: t("Chaque fourmi arrivée dépose une trace. Plus son trajet est court, plus la trace est forte.", "Each ant that arrives leaves a trail. The shorter its trip, the stronger the trail.") },
-    { h: t("Tester", "Test"), p: t("Au départ, le choix est presque libre. Quelques fourmis continuent toujours d’explorer.", "At first the choice is almost free. A few ants always keep exploring.") },
-    { h: t("Renforcer", "Reinforce"), p: t("Les traces s’évaporent. Seul le chemin qui sert vraiment reste visible.", "Trails evaporate. Only the path that is really used stays visible.") },
+    { h: t("Relier", "Connect"), p: t("Chaque oiseau suit ses sept voisins les plus proches. Dans l’entreprise, achats, stock, production et ventes lisent la même donnée.", "Each bird follows its seven nearest neighbours. In a company, purchasing, stock, production and sales read the same data.") },
+    { h: t("Partager", "Share"), p: t("Coupez l’information : chacun continue de voler, mais l’ensemble se défait. C’est ce qui arrive quand chaque service tient son propre fichier.", "Cut the information: everyone keeps flying, but the group falls apart. That is what happens when each department keeps its own file.") },
+    { h: t("Ajuster", "Adjust"), p: t("Rétablissez-la : la nuée se reforme sans chef. Un bon flux corrige ses écarts avant qu’ils ne grandissent.", "Restore it: the flock forms again with no leader. A good flow corrects its gaps before they grow.") },
   ],
+};
+
+export const scenes = {
+  nodes: [t("Achats", "Purchasing"), t("Stocks", "Stock"), t("Production", "Production"), t("Ventes", "Sales"), t("Données", "Data")],
+  site: t("Site", "Site"),
+  system: t("Système", "System"),
 };
 
 export const method = {
@@ -208,7 +208,7 @@ export const skills = {
 };
 
 export const education = {
-  title: t("Parcours académique", "Education"),
+  title: t("Formation", "Education"),
   items: [
     { h: t("Cycle ingénieur en génie industriel", "Industrial engineering degree"), s: t("École Nationale d’Ingénieurs de Bizerte (ENIB)", "École Nationale d’Ingénieurs de Bizerte (ENIB)"), p: t("Dernière année", "Final year") },
     { h: t("Cycle préparatoire MPSI", "Preparatory classes (MPSI)"), s: t("Institut Préparatoire aux Études d’Ingénieurs d’El Manar (IPEIEM)", "Institut Préparatoire aux Études d’Ingénieurs d’El Manar (IPEIEM)"), p: t("Mathématiques et physique", "Mathematics and physics") },
